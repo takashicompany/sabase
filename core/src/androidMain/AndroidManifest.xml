@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  sabase はアプリに権限や設定を押しつけない。権限・SDK のサービス・通信の設定は、
+  sabase を使うアプリが自分のマニフェストで宣言する（README の「アプリが宣言するもの」）。
+-->
+<manifest />

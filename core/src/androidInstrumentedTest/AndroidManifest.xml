@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- プラグインがマイクを求める確認のため（使うアプリと同じく、アプリ側で宣言する） -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <application>
+        <activity android:name="glass.sabase.plugin.TestActivity" android:exported="false" />
+    </application>
+</manifest>

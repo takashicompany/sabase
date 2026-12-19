@@ -1,0 +1,9 @@
+{
+  "appName": "sabase launcher",
+  "allowUrlInput": true,
+  "plugins": [
+    { "title": "ショーケース", "path": "plugins/showcase/index.html", "description": "全ページを順に試す" },
+    { "title": "ドッジ", "path": "plugins/dodge/index.html", "description": "首を振って岩をよけるゲーム" },
+    { "title": "マイクメーター", "path": "plugins/mic-meter/index.html", "description": "グラスのマイク音量を表示" }
+  ]
+}

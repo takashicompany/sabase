@@ -1,0 +1,19 @@
+sabase
+Copyright 2026 sabase contributors
+
+このリポジトリのコードは Apache License 2.0（LICENSE）で提供します。
+
+一部のコード（Gradle・SwiftPM・Xcode の設定、接続処理、Android / iOS の初期化）は
+次のサンプルをもとに改変しています。
+
+  Sabera App SDK Samples
+  Copyright 2026 株式会社jig.jp
+  Apache License 2.0
+
+サンプルが依存する Sabera App SDK 本体（jp.jig.sabera.app.sdk:*、AAR / XCFramework）は
+このリポジトリには含まれず、Apache License 2.0 の対象外です。
+SDK 本体の利用には別途 SDK 利用規約が適用されます。
+
+Android 版の SDK には BSD 3-Clause で提供される Opus (libopus) が含まれます。
+SDK を組み込んだアプリを配布するときは、libopus の表記をアプリ内に載せてください
+（sabase の「お知らせ・ライセンス」画面に載せてあります）。
