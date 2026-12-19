@@ -355,5 +355,5 @@ SDK 1.3.1 の `GlassClient.captureScreenshot` を、プラグインから `saber
 
 ## ライセンス
 
-sabase のコードは Apache License 2.0（`LICENSE`・`NOTICE`）。一部は Sabera App SDK Samples（Copyright 2026 株式会社jig.jp、Apache License 2.0）をもとにしている。
+sabase のコードは MIT（`LICENSE`）。一部は Sabera App SDK Samples（Copyright 2026 株式会社jig.jp、Apache License 2.0）をもとにしていて、その部分には Apache License 2.0（`LICENSE-APACHE`・`NOTICE`）が適用される。
 SABERA App SDK 本体には別途 SDK 利用規約が適用される。Android 版 SDK に含まれる libopus（BSD 3-Clause）の表記は `Notices` が持ち、アプリがお知らせ・ライセンスの画面に出す。

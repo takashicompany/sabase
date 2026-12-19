@@ -98,5 +98,5 @@ iOS での組み込み、アプリに必要な権限、プロジェクトへの�
 
 ## ライセンス
 
-Apache License 2.0（`LICENSE`・`NOTICE`）。一部は Sabera App SDK Samples（Copyright 2026 株式会社jig.jp、Apache License 2.0）をもとにしています。
+MIT（`LICENSE`）。一部は Sabera App SDK Samples（Copyright 2026 株式会社jig.jp、Apache License 2.0）をもとにしていて、その部分には Apache License 2.0（`LICENSE-APACHE`・`NOTICE`）が適用されます。
 SABERA App SDK 本体には、別に SDK の利用規約が適用されます。

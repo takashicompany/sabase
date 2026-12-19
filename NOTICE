@@ -1,14 +1,16 @@
 sabase
-Copyright 2026 sabase contributors
+Copyright 2026 takashicompany
 
-このリポジトリのコードは Apache License 2.0（LICENSE）で提供します。
+このリポジトリのコードは MIT License（LICENSE）で提供します。
 
 一部のコード（Gradle・SwiftPM・Xcode の設定、接続処理、Android / iOS の初期化）は
 次のサンプルをもとに改変しています。
 
   Sabera App SDK Samples
   Copyright 2026 株式会社jig.jp
-  Apache License 2.0
+  Apache License 2.0（LICENSE-APACHE）
+
+もとにした部分には、引き続き Apache License 2.0 が適用されます。
 
 サンプルが依存する Sabera App SDK 本体（jp.jig.sabera.app.sdk:*、AAR / XCFramework）は
 このリポジトリには含まれず、Apache License 2.0 の対象外です。
